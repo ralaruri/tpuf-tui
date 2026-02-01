@@ -1,0 +1,4 @@
+.env
+tpuf-tui
+*.exe
+.DS_Store
