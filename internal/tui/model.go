@@ -121,7 +121,7 @@ func (m Model) loadDocuments(namespace string) tea.Cmd {
 		if err != nil {
 			return errMsg{err}
 		}
-		return documentsLoadedMsg{documents: resp.Vectors, cursor: resp.NextCursor}
+		return documentsLoadedMsg{documents: resp.Rows, cursor: resp.NextCursor}
 	}
 }
 

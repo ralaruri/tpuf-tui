@@ -2,6 +2,8 @@
 
 A terminal UI for browsing Turbopuffer vector database namespaces and documents.
 
+![Demo](demo.gif)
+
 ## Install
 
 ```bash
